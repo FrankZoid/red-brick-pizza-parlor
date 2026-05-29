@@ -1,0 +1,22 @@
+{
+  "restaurant_name": "Red Brick Pizza Parlor",
+  "description": "Neighborhood pizza parlor serving hand-tossed pies, pasta, subs, salads, and family-style Italian favorites.",
+  "address": {
+    "street": "4821 Grove Avenue",
+    "city": "Richmond",
+    "state": "VA",
+    "zip": "23226"
+  },
+  "phone": "(804) 555-2198",
+  "email": "hello@redbrickpizzaparlor.com",
+  "hours": {
+    "Monday": "Closed",
+    "Tuesday": "11:00 AM - 9:00 PM",
+    "Wednesday": "11:00 AM - 9:00 PM",
+    "Thursday": "11:00 AM - 9:00 PM",
+    "Friday": "11:00 AM - 10:00 PM",
+    "Saturday": "11:00 AM - 10:00 PM",
+    "Sunday": "12:00 PM - 8:00 PM"
+  },
+  "holiday_note": "Holiday hours may vary. Please call ahead before visiting on major holidays."
+}

@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Red Brick Pizza Parlor | Neighborhood Pizza, Pasta & Family Favorites</title>
+  <meta name="description" content="Red Brick Pizza Parlor in Richmond, Virginia serves hand-tossed pies, pasta, subs, salads, and family-style Italian favorites in a warm, welcoming neighborhood atmosphere.">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Favicon placeholder (uses logo as icon) -->
+  <link rel="icon" type="image/jpeg" href="logo/red-brick-pizza-logo.jpg">
+</head>
+<body>
+
+  <!-- HEADER / NAVIGATION -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="#hero" class="logo-link" id="nav-brand-logo">
+        <img src="logo/red-brick-pizza-logo.jpg" alt="Red Brick Pizza Parlor Logo" class="header-logo" id="logo-img">
+        <span class="brand-name">Red Brick Pizza Parlor</span>
+      </a>
+      
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu" id="nav-links-menu">
+          <li><a href="#hero" class="nav-link active" id="link-hero">Home</a></li>
+          <li><a href="#about" class="nav-link" id="link-about">About</a></li>
+          <li><a href="#menu" class="nav-link" id="link-menu">Menu</a></li>
+          <li><a href="#food-gallery" class="nav-link" id="link-gallery">Gallery</a></li>
+          <li><a href="#specials" class="nav-link" id="link-specials">Specials</a></li>
+          <li><a href="#hours" class="nav-link" id="link-hours">Hours</a></li>
+          <li><a href="#location-contact" class="nav-link" id="link-location">Location</a></li>
+          <li><a href="#parking" class="nav-link" id="link-parking">Parking</a></li>
+        </ul>
+      </nav>
+      
+      <button class="mobile-nav-toggle" aria-label="Toggle Navigation Menu" aria-expanded="false" id="menu-hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    
+    <!-- 1. HERO SECTION -->
+    <header class="hero-section" id="hero">
+      <div class="hero-bg">
+        <img src="images/red-brick-pizza-exterior-hero.jpg" alt="Red Brick Pizza Parlor Exterior and Neighborhood Vibe">
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 0.25rem;"><path d="M12 2L2 22h20L12 2z"></path></svg>
+            Richmond, Virginia
+          </div>
+          <h1 class="hero-title">Neighborhood Pizza, Pasta & Family Favorites</h1>
+          <p class="hero-description">Red Brick Pizza Parlor is a casual neighborhood pizza spot in Richmond, Virginia, serving hand-tossed pies, pasta, subs, salads, and family-style Italian favorites.</p>
+          <div class="hero-actions">
+            <a href="menu/red-brick-pizza-sample-menu.pdf" target="_blank" class="btn btn-primary" id="hero-cta-menu">View Menu</a>
+            <a href="https://www.google.com/maps/place/Red+Brick+Pizza+Parlor" target="_blank" class="btn btn-secondary" id="hero-cta-directions">Get Directions</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- 2. ABOUT SECTION -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-content-wrapper">
+            <div class="section-header" style="text-align: left; margin-left: 0; margin-bottom: 2rem;">
+              <span class="section-subtitle">Welcome to the Parlor</span>
+              <h2 class="section-title" style="text-align: left; margin-bottom: 0.5rem;">About Red Brick Pizza Parlor</h2>
+              <div style="width: 50px; height: 3px; background-color: var(--color-secondary); margin-top: 1rem; border-radius: var(--border-radius-full);"></div>
+            </div>
+            <p class="about-intro">Whether you are stopping in for a quick lunch, picking up dinner for the family, or sharing a pizza with friends, we keep things simple, fresh, and welcoming.</p>
+            <p class="about-body">Red Brick Pizza Parlor is a casual neighborhood pizza spot serving hand-tossed pies, pasta, subs, salads, and family-style Italian favorites. We keep things simple with fresh ingredients, friendly service, and a comfortable place to grab lunch, pick up dinner, or share a meal with family and friends.</p>
+            
+            <div class="about-features">
+              <div class="about-feature">
+                <div class="about-feature-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"></path><path d="M12 6v6l4 2"></path></svg>
+                </div>
+                <div>
+                  <h3 class="about-feature-title">Fresh Ingredients</h3>
+                  <p class="about-feature-desc">Quality hand-tossed dough prepared daily.</p>
+                </div>
+              </div>
+              <div class="about-feature">
+                <div class="about-feature-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                </div>
+                <div>
+                  <h3 class="about-feature-title">Family Friendly</h3>
+                  <p class="about-feature-desc">A comfortable local spot for all ages.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="about-image-wrapper">
+            <img src="images/red-brick-pizza-dining-room.jpg" alt="Cozy Dining Room at Red Brick Pizza Parlor" class="about-main-image">
+            <div class="about-badge-overlay">
+              <span class="about-badge-number">100%</span>
+              <span class="about-badge-text">Locally Owned</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. MENU SECTION -->
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Our Offerings</span>
+          <h2 class="section-title">Pizza, Pasta, Subs & More</h2>
+        </div>
+        
+        <div class="menu-card">
+          <div class="menu-info">
+            <h3 class="menu-heading">Hand-Tossed Pies & Classic Pizzeria Fare</h3>
+            <p class="menu-text">From hand-tossed pizzas and classic pasta dishes to hot subs, fresh salads, and family-style favorites, Red Brick Pizza Parlor has something for everyone at the table.</p>
+            
+            <ul class="menu-bullets">
+              <li class="menu-bullet-item">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Hand-Tossed Pizzas
+              </li>
+              <li class="menu-bullet-item">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Classic Pasta Entrées
+              </li>
+              <li class="menu-bullet-item">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Hot Pressed Subs
+              </li>
+              <li class="menu-bullet-item">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Fresh Garden Salads
+              </li>
+            </ul>
+          </div>
+          
+          <div class="menu-cta-area">
+            <div class="menu-pdf-icon-wrapper">
+              <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+              <span class="menu-pdf-tag">PDF</span>
+            </div>
+            <h4 class="menu-cta-title">Full Dinner & Lunch Menu</h4>
+            <p class="menu-cta-desc">Download or view our detailed menu with complete sizing and pricing options.</p>
+            <a href="menu/red-brick-pizza-sample-menu.pdf" target="_blank" class="btn btn-primary" id="menu-btn-download">View Menu</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. FOOD GALLERY SECTION -->
+    <section class="section gallery-section" id="food-gallery">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Fresh From the Oven</span>
+          <h2 class="section-title">Food Gallery</h2>
+        </div>
+        
+        <div class="gallery-grid">
+          <!-- 1. Cheese Pizza -->
+          <div class="gallery-item gallery-item-size-1" id="gallery-cheese-pizza">
+            <img src="images/red-brick-pizza-cheese-pizza.jpg" alt="Classic Cheese Pizza" class="gallery-img">
+            <div class="gallery-overlay">
+              <span class="gallery-category">Pizzas</span>
+              <h3 class="gallery-title">Classic Cheese Pizza</h3>
+            </div>
+          </div>
+          
+          <!-- 2. Pepperoni Closeup -->
+          <div class="gallery-item gallery-item-size-2" id="gallery-pepperoni-closeup">
+            <img src="images/red-brick-pizza-pepperoni-closeup.jpg" alt="Pepperoni Pizza Close-up" class="gallery-img">
+            <div class="gallery-overlay">
+              <span class="gallery-category">Pizzas</span>
+              <h3 class="gallery-title">Fresh Pepperoni Pizza</h3>
+            </div>
+          </div>
+          
+          <!-- 3. Pasta -->
+          <div class="gallery-item gallery-item-size-2" id="gallery-pasta">
+            <img src="images/red-brick-pizza-pasta.jpg" alt="Family-Style Italian Pasta" class="gallery-img">
+            <div class="gallery-overlay">
+              <span class="gallery-category">Pastas</span>
+              <h3 class="gallery-title">Family-Style Pasta</h3>
+            </div>
+          </div>
+          
+          <!-- 4. Italian Sub -->
+          <div class="gallery-item gallery-item-size-2" id="gallery-sub">
+            <img src="images/red-brick-pizza-italian-sub.jpg" alt="Hot Pressed Italian Sub" class="gallery-img">
+            <div class="gallery-overlay">
+              <span class="gallery-category">Subs</span>
+              <h3 class="gallery-title">Classic Italian Sub</h3>
+            </div>
+          </div>
+          
+          <!-- 5. Traditional Oven -->
+          <div class="gallery-item gallery-item-size-3" id="gallery-oven">
+            <img src="images/red-brick-pizza-oven.jpg" alt="Traditional Brick Oven Prep" class="gallery-img">
+            <div class="gallery-overlay">
+              <span class="gallery-category">Kitchen</span>
+              <h3 class="gallery-title">Traditional Brick Oven</h3>
+            </div>
+          </div>
+          
+          <!-- 6. Dining Room -->
+          <div class="gallery-item gallery-item-size-5" id="gallery-dining">
+            <img src="images/red-brick-pizza-dining-room.jpg" alt="Red Brick Pizza Parlor Warm Dining Room" class="gallery-img">
+            <div class="gallery-overlay">
+              <span class="gallery-category">Ambiance</span>
+              <h3 class="gallery-title">Warm Dining Room</h3>
+            </div>
+          </div>
+          
+          <!-- 7. Pizzeria Exterior -->
+          <div class="gallery-item gallery-item-size-5" id="gallery-exterior">
+            <img src="images/red-brick-pizza-exterior-hero.jpg" alt="Red Brick Pizza Parlor Pizzeria Exterior" class="gallery-img">
+            <div class="gallery-overlay">
+              <span class="gallery-category">Welcome</span>
+              <h3 class="gallery-title">Pizzeria Exterior</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SPECIALS SECTION -->
+    <section class="section specials-section" id="specials">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Pizzeria Deals</span>
+          <h2 class="section-title">Specials</h2>
+        </div>
+        
+        <div class="specials-grid">
+          <!-- Special 1 -->
+          <div class="special-card" id="special-lunch">
+            <span class="special-tag-bubble">Lunch</span>
+            <div class="special-card-body">
+              <div class="special-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+              </div>
+              <h3 class="special-title">Two-Slice Lunch Special</h3>
+              <p class="special-desc">Stop in Tuesday through Friday for two cheese slices and a fountain drink.</p>
+              <div class="special-availability">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                Tuesday – Friday
+              </div>
+            </div>
+          </div>
+          
+          <!-- Special 2 -->
+          <div class="special-card" id="special-family">
+            <span class="special-tag-bubble">Weekly Deal</span>
+            <div class="special-card-body">
+              <div class="special-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+              </div>
+              <h3 class="special-title">Family Pizza Night</h3>
+              <p class="special-desc">Every Wednesday, enjoy a large one-topping pizza, house salad, and garlic knots for a family-friendly dinner deal.</p>
+              <div class="special-availability">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                Wednesdays Only
+              </div>
+            </div>
+          </div>
+          
+          <!-- Special 3 -->
+          <div class="special-card" id="special-weekend">
+            <span class="special-tag-bubble">Weekend</span>
+            <div class="special-card-body">
+              <div class="special-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              </div>
+              <h3 class="special-title">Weekend Specialty Pie</h3>
+              <p class="special-desc">Each weekend, the kitchen features a rotating specialty pizza made with seasonal toppings.</p>
+              <div class="special-availability">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                Saturday & Sunday
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. HOURS SECTION -->
+    <section class="section hours-section" id="hours">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Plan Your Visit</span>
+          <h2 class="section-title">Hours</h2>
+        </div>
+        
+        <div class="hours-grid">
+          <div class="hours-table-wrapper">
+            <table class="hours-table">
+              <tbody>
+                <tr class="hours-row closed">
+                  <th class="hours-day">Monday</th>
+                  <td class="hours-time">Closed</td>
+                </tr>
+                <tr class="hours-row">
+                  <th class="hours-day">Tuesday</th>
+                  <td class="hours-time">11:00 AM - 9:00 PM</td>
+                </tr>
+                <tr class="hours-row">
+                  <th class="hours-day">Wednesday</th>
+                  <td class="hours-time">11:00 AM - 9:00 PM</td>
+                </tr>
+                <tr class="hours-row">
+                  <th class="hours-day">Thursday</th>
+                  <td class="hours-time">11:00 AM - 9:00 PM</td>
+                </tr>
+                <tr class="hours-row">
+                  <th class="hours-day">Friday</th>
+                  <td class="hours-time">11:00 AM - 10:00 PM</td>
+                </tr>
+                <tr class="hours-row">
+                  <th class="hours-day">Saturday</th>
+                  <td class="hours-time">11:00 AM - 10:00 PM</td>
+                </tr>
+                <tr class="hours-row">
+                  <th class="hours-day">Sunday</th>
+                  <td class="hours-time">12:00 PM - 8:00 PM</td>
+                </tr>
+              </tbody>
+            </table>
+            
+            <div class="hours-note-box">
+              <div class="hours-note-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+              </div>
+              <p class="hours-note-text">Holiday hours may vary. Please call ahead before visiting on major holidays.</p>
+            </div>
+          </div>
+          
+          <div class="hours-visual">
+            <img src="images/red-brick-pizza-oven.jpg" alt="Baking Fresh Hand-Tossed Pizza in Brick Oven" class="hours-image">
+            <div class="hours-tag">
+              <span class="hours-tag-text">Freshly<br>Baked<br>Daily</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. LOCATION AND CONTACT SECTION -->
+    <section class="section contact-section" id="location-contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Find & Contact Us</span>
+          <h2 class="section-title">Location & Contact</h2>
+        </div>
+        
+        <div class="contact-grid">
+          <div class="contact-info-panel">
+            <p class="contact-intro">Have a question or looking to grab lunch or dinner? Give us a call or visit us at our Grove Avenue parlor. We would love to serve you!</p>
+            
+            <div class="contact-cards">
+              <!-- Card 1: Address -->
+              <div class="contact-card-item">
+                <div class="contact-card-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                </div>
+                <div>
+                  <h4 class="contact-card-title">Address</h4>
+                  <p class="contact-card-detail">4821 Grove Avenue<br>Richmond, VA 23226</p>
+                </div>
+              </div>
+              
+              <!-- Card 2: Phone -->
+              <div class="contact-card-item">
+                <div class="contact-card-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                </div>
+                <div>
+                  <h4 class="contact-card-title">Phone</h4>
+                  <p class="contact-card-detail"><a href="tel:+18045552198">(804) 555-2198</a></p>
+                </div>
+              </div>
+              
+              <!-- Card 3: Email -->
+              <div class="contact-card-item">
+                <div class="contact-card-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                </div>
+                <div>
+                  <h4 class="contact-card-title">Email</h4>
+                  <p class="contact-card-detail"><a href="mailto:hello@redbrickpizzaparlor.com">hello@redbrickpizzaparlor.com</a></p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="contact-buttons-row">
+              <a href="tel:+18045552198" class="btn btn-primary" id="contact-btn-call">Call Now</a>
+              <a href="https://www.google.com/maps/place/Red+Brick+Pizza+Parlor" target="_blank" class="btn btn-outline" id="contact-btn-directions">Get Directions</a>
+            </div>
+          </div>
+          
+          <!-- Interactive Google Map Embed -->
+          <div class="contact-map-container" id="google-map-embed">
+            <iframe 
+              src="https://maps.google.com/maps?q=4821%20Grove%20Avenue,%20Richmond,%20VA%2023226&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+              width="100%" 
+              height="100%" 
+              style="border:0; min-height: 440px; display: block;" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Red Brick Pizza Parlor Location Map">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. PARKING SECTION -->
+    <section class="section parking-section" id="parking">
+      <div class="container">
+        <div class="parking-card">
+          <div class="parking-icon-wrapper">
+            <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><path d="M9 17V7h4a3 3 0 0 1 0 6H9"></path></svg>
+          </div>
+          <div class="parking-info">
+            <h2 class="parking-title">Parking</h2>
+            <p class="parking-text">Street parking is available along Grove Avenue and nearby side streets. Guests may also find public parking within a short walk of the restaurant.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 9. FOOTER SECTION -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        
+        <!-- Brand Description column -->
+        <div class="footer-brand">
+          <div class="footer-logo-wrapper">
+            <img src="logo/red-brick-pizza-logo.jpg" alt="Red Brick Pizza Logo" class="footer-logo" id="footer-logo-img">
+            <span class="footer-brand-name">Red Brick Pizza Parlor</span>
+          </div>
+          <p class="footer-desc">Neighborhood pizza parlor serving hand-tossed pies, pasta, subs, salads, and family-style Italian favorites.</p>
+        </div>
+        
+        <!-- Navigation Links column -->
+        <div>
+          <span class="footer-links-title">Quick Links</span>
+          <ul class="footer-links-list">
+            <li class="footer-link-item"><a href="#hero">Home</a></li>
+            <li class="footer-link-item"><a href="#about">About</a></li>
+            <li class="footer-link-item"><a href="#menu">Our Menu</a></li>
+            <li class="footer-link-item"><a href="#food-gallery">Food Gallery</a></li>
+            <li class="footer-link-item"><a href="#specials">Weekly Specials</a></li>
+            <li class="footer-link-item"><a href="#hours">Hours</a></li>
+            <li class="footer-link-item"><a href="#location-contact">Location & Contact</a></li>
+            <li class="footer-link-item"><a href="#parking">Parking Information</a></li>
+          </ul>
+        </div>
+        
+        <!-- Contact & Instagram links column -->
+        <div class="footer-contact-info">
+          <span class="footer-links-title">Get in Touch</span>
+          
+          <div class="footer-contact-row">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            <span>4821 Grove Avenue, Richmond, VA 23226</span>
+          </div>
+          
+          <div class="footer-contact-row">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            <a href="tel:+18045552198">(804) 555-2198</a>
+          </div>
+          
+          <div class="footer-contact-row">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            <a href="mailto:hello@redbrickpizzaparlor.com">hello@redbrickpizzaparlor.com</a>
+          </div>
+          
+          <div class="footer-social-wrapper">
+            <a href="https://instagram.com/redbrickpizzaparlor" target="_blank" class="footer-social-link" id="footer-social-instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              <span>@redbrickpizzaparlor</span>
+            </a>
+          </div>
+        </div>
+        
+      </div>
+      
+      <div class="footer-bottom">
+        <p class="footer-copyright" id="copyright-text">© 2026 Red Brick Pizza Parlor. All rights reserved.</p>
+        <p class="footer-credits" id="credits-text">Created for the Red Brick Pizza Parlor neighborhood spot.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script File -->
+  <script src="script.js"></script>
+</body>
+</html>
